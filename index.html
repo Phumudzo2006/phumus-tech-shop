@@ -3,102 +3,333 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phumus Tech Shop</title>
+  <title>Phumudzo Tech Shop</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Navbar -->
+  <!--  Navbar  -->
   <nav class="navbar">
     <div class="container">
       <a href="#about" class="nav-link">About</a>
       <a href="#skills" class="nav-link">Skills</a>
       <a href="#projects" class="nav-link">Projects</a>
+      <a href="#services" class="nav-link">Services</a>
       <a href="#contact" class="nav-link">Contact</a>
+      <a href="resume.pdf" class="nav-link" download>Resume</a>
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!--  Hero Section  -->
   <header class="hero fade-in">
     <div class="hero-content">
-      <img src="images/profile.jpg" alt="Phumus Tech Shop" class="hero-img">
-      <h1>Phumus Tech Shop</h1>
-      <p>Explore my computer science projects, technical skills, and software development experience.</p>
+
+      <img src="images/profile.jpg" alt="Phumudzo Tech Shop" class="hero-img">
+
+      <div class="shop-availability">
+        Available for <strong>Freelance & Internships</strong>
+      </div>
+
+      <h1>Phumudzo Tech Shop</h1>
+
+      <p>
+        Showcasing my journey in Computer Science and Mathematics through
+        hands-on projects, technical skills, and software development experience.
+      </p>
+
       <div class="hero-buttons">
         <a href="#projects" class="btn">View My Work</a>
-        <a href="resume.pdf" class="btn">Download Resume</a>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
       </div>
+
     </div>
   </header>
 
-  <!-- About Section -->
-  <section id="about" class="fade-in">
+  <!--  About Section  -->
+  <section id="about" class="about-section fade-in">
+    <h2 class="section-title">About Me</h2>
+
     <div class="about-container">
-      <img src="images/about.jpg" alt="Phumus Tech" class="about-img">
+
+      <img src="images/about.jpg" alt="Phumudzo Matshaya" class="about-img">
+
       <div class="about-text">
-        <h2>About Me</h2>
-        <p>I'm a passionate computer science student at the University of South Africa dedicated to building innovative software solutions. I have hands-on experience in modern development technologies and a strong foundation in CS principles.</p>
-        <h3>Academic Background</h3>
-        <p>BSc in Computer Science and Mathematics in progress | UNISA | Expected Graduation: 2027</p>
-        <p>Relevant Coursework: Data Structures, Algorithms, Database Design, Software Engineering, Web Development, Operating Systems</p>
-        <h3>Career Aspirations</h3>
+        <p>
+          Hello! I’m <strong>Matshaya Phumudzo</strong>, a 19-year-old second-year
+          BSc student in Mathematics and Computer Science at the University of South Africa.
+          I’m passionate about problem-solving, continuous learning, and building efficient systems
+          and professional websites.
+        </p>
+
+        <h3>Technical Skills</h3>
         <ul>
-          <li>Full-stack development</li>
-          <li>Web Development: Responsive applications</li>
-          <li>Software Engineering: Clean, maintainable code</li>
-          <li>Continuous learning and collaboration</li>
+          <li>C++, Python, JavaScript / TypeScript, Java</li>
+          <li>Web Development: HTML, CSS, React, Next.js</li>
+          <li>Databases & Tools: SQL, NoSQL, Git, VS Code, Qt Creator</li>
         </ul>
+
+        <h3>Career Goals</h3>
+        <ul>
+          <li>Become a Full-Stack Developer</li>
+          <li>Build responsive and user-friendly applications</li>
+          <li>Write clean, maintainable, and scalable code</li>
+          <li>Continuously learn and solve real-world problems</li>
+        </ul>
+
+        <h3>Interests</h3>
+        <p>
+          I enjoy algorithmic problem-solving, system simulations, and building
+          personal projects that expand my skills in C++ and web development.
+        </p>
       </div>
+
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="fade-in">
-    <h2>Technical Expertise</h2>
-    <h3>Languages</h3>
-    <p>JavaScript/TypeScript, Python, Java, C++, HTML, React</p>
-    <h3>Frameworks & Tools</h3>
-    <p>React, Next.js, Node.js, Express, Git, GitHub, SQL & NoSQL Databases</p>
+  <!--  Skills Section  -->
+<section id="skills" class="skills-section fade-in">
+  <h2 class="section-title">Skills & Expertise</h2>
+
+  <div class="skills-container">
+
+    <!-- Skill Category -->
+    <div class="skill-card">
+      <h3>Programming Languages</h3>
+      <ul>
+        <li>C++ <span>Advanced</span></li>
+        <li>Python <span>Intermediate</span></li>
+        <li>Java <span>Intermediate</span></li>
+        <li>JavaScript / TypeScript <span>Intermediate</span></li>
+      </ul>
+    </div>
+
+    <!-- Skill Category -->
+    <div class="skill-card">
+      <h3>Web Development</h3>
+      <ul>
+        <li>HTML & CSS <span>Advanced</span></li>
+        <li>React <span>Intermediate</span></li>
+        <li>Next.js <span>Beginner</span></li>
+        <li>Responsive Design <span>Advanced</span></li>
+      </ul>
+    </div>
+
+    <!-- Skill Category -->
+    <div class="skill-card">
+      <h3>Tools & Technologies</h3>
+      <ul>
+        <li>Git & GitHub <span>Intermediate</span></li>
+        <li>SQL / NoSQL <span>Intermediate</span></li>
+        <li>VS Code <span>Advanced</span></li>
+        <li>Qt Creator <span>Intermediate</span></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= Projects Section ================= -->
+<section id="projects" class="projects-section fade-in">
+  <h2 class="section-title">Selected Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="project-content">
+        <h3>Small Business Website</h3>
+        <p>
+          A modern, responsive business website designed to improve online
+          visibility and customer engagement.
+        </p>
+
+        <ul class="project-tags">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <div class="project-links">
+          <a href="#" class="project-btn">Live Demo</a>
+          <a href="#" class="project-btn outline">Source Code</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="project-content">
+        <h3>Web Application Dashboard</h3>
+        <p>
+          A custom web application with authentication, data management,
+          and an admin dashboard for business operations.
+        </p>
+
+        <ul class="project-tags">
+          <li>React</li>
+          <li>API</li>
+          <li>SQL</li>
+        </ul>
+
+        <div class="project-links">
+          <a href="#" class="project-btn">Live Demo</a>
+          <a href="#" class="project-btn outline">Source Code</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="project-content">
+        <h3>AI Chatbot Assistant</h3>
+        <p>
+          An AI-powered chatbot designed to automate customer support
+          and handle common business inquiries.
+        </p>
+
+        <ul class="project-tags">
+          <li>Python</li>
+          <li>AI</li>
+          <li>Machine Learning</li>
+        </ul>
+
+        <div class="project-links">
+          <a href="#" class="project-btn">Demo</a>
+          <a href="#" class="project-btn outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+  <!-- ================= Services Section ================= -->
+  <section id="services" class="services-section fade-in">
+    <h2 class="section-title">My Services</h2>
+
+    <div class="services-grid">
+      <!-- Website Development -->
+<div class="service-card">
+  <h3>Website Development for Small Businesses</h3>
+
+  <p>
+    Professional, responsive websites tailored for small businesses to
+    increase online presence and attract customers.
+  </p>
+
+  <ul>
+    <li>Business & portfolio websites</li>
+    <li>Mobile-friendly & fast loading</li>
+    <li>SEO-ready structure</li>
+    <li>Modern UI & clean design</li>
+  </ul>
+
+  <span class="price">From R1,500</span>
+
+  <a
+    href="https://wa.me/27796315320?text=Hi%2C%20I%20need%20a%20business%20website"
+    class="service-btn"
+    target="_blank"
+  >
+    Get a Website
+  </a>
+</div>
+
+<!-- Web & Mobile Apps -->
+<div class="service-card">
+  <h3>Web & Mobile App Development</h3>
+
+  <p>
+    Custom web applications designed to automate processes, manage data,
+    and improve business efficiency.
+  </p>
+
+  <ul>
+    <li>Custom web applications</li>
+    <li>Admin dashboards</li>
+    <li>API integration</li>
+    <li>Scalable & secure architecture</li>
+  </ul>
+
+  <span class="price">From R3,000</span>
+
+  <a
+    href="https://wa.me/27796315320?text=Hi%2C%20I%20need%20a%20web%20or%20mobile%20app"
+    class="service-btn"
+    target="_blank"
+  >
+    Build My App
+  </a>
+</div>
+
+<!-- AI & Machine Learning -->
+<div class="service-card">
+  <h3>AI Bots & Machine Learning Solutions</h3>
+
+  <p>
+    Smart AI-powered solutions to automate customer support,
+    analyze data, and improve decision-making.
+  </p>
+
+  <ul>
+    <li>AI chatbots & automation</li>
+    <li>Machine learning models</li>
+    <li>Data analysis & predictions</li>
+    <li>Business process automation</li>
+  </ul>
+
+  <span class="price">Custom Pricing</span>
+
+  <a
+    href="https://wa.me/27796315320?text=Hi%2C%20I%20need%20AI%20or%20machine%20learning%20solutions"
+    class="service-btn"
+    target="_blank"
+  >
+    Talk AI
+  </a>
+</div>
+
+
+      <div class="service-card">
+        <h3>C++ Assignment & Project Assistance</h3>
+
+        <p>
+          Helping university students understand concepts, debug errors,
+          and build reliable C++ programs.
+        </p>
+
+        <ul>
+          <li>Debugging and error fixing</li>
+          <li>Line-by-line code explanations</li>
+          <li>Building simple to intermediate programs</li>
+        </ul>
+
+        <span class="price">From R150 – R500</span>
+
+        <a
+          href="https://wa.me/27796315320?text=Hi%2C%20I%20need%20C%2B%2B%20assignment%20assistance"
+          class="service-btn"
+          target="_blank"
+        >
+          Book Now
+        </a>
+      </div>
+
+    </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="fade-in">
-    <h2>Featured Projects</h2>
+  
 
-    <div class="project">
-      <h3>Project One</h3>
-      <p>Description: Modern web app built with React, TypeScript, Tailwind. Solves XYZ problem.</p>
-      <div class="project-tags">
-        <span>React</span><span>TypeScript</span><span>Tailwind</span>
-      </div>
-      <a href="#" class="btn-small" target="_blank">View Live</a>
-      <a href="#" class="btn-small" target="_blank">View Code</a>
-    </div>
-
-    <div class="project">
-      <h3>Project Two</h3>
-      <p>Description: Machine learning project using Python & TensorFlow. Dataset analysis and prediction model.</p>
-      <div class="project-tags">
-        <span>Python</span><span>TensorFlow</span><span>ML</span>
-      </div>
-      <a href="#" class="btn-small" target="_blank">View Live</a>
-      <a href="#" class="btn-small" target="_blank">View Code</a>
-    </div>
-
-    <div class="project">
-      <h3>Project Three</h3>
-      <p>Description: Full-stack application with Node.js, Express, and MongoDB. Scalable backend architecture.</p>
-      <div class="project-tags">
-        <span>Node.js</span><span>Express</span><span>MongoDB</span>
-      </div>
-      <a href="#" class="btn-small" target="_blank">View Live</a>
-      <a href="#" class="btn-small" target="_blank">View Code</a>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
+  <!-- ================= Contact Section ================= -->
   <section id="contact" class="fade-in">
     <h2>Get In Touch</h2>
+
     <form>
       <input type="text" placeholder="Name" required>
       <input type="email" placeholder="Email" required>
@@ -106,14 +337,36 @@
       <textarea placeholder="Message" required></textarea>
       <button type="submit">Send Message</button>
     </form>
-    <p>Email: phumumatshaya@gmail.com | Phone: +27 79 631 5320</p>
-    <p>GitHub: <a href="#">github.com/phumudzo2006</a> | Instagram: <a href="#">https://www.instagram.com/machaya_/</a></p>
-    <p>WhatsApp: <a href="#">+27 79 631 5320</a></p>
+
+    <p>
+      Email:
+      <a href="mailto:phumumatshaya@gmail.com">phumumatshaya@gmail.com</a> |
+      Phone: <a href="tel:+27796315320">+27 79 631 5320</a>
+    </p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/phumudzo2006" target="_blank">
+        github.com/phumudzo2006
+      </a>
+      |
+      Instagram:
+      <a href="https://www.instagram.com/phumudzo.dev/" target="_blank">
+        @phumudzo.dev
+      </a>
+    </p>
+
+    <p>
+      WhatsApp:
+      <a href="https://wa.me/27796315320" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </p>
   </section>
 
-  <!-- Footer -->
+  <!-- ================= Footer ================= -->
   <footer>
-    <p>© 2025 Phumus Tech Shop. All rights reserved.</p>
+    <p>© 2025 Phumudzo.dev | Built with by Phumudzo</p>
   </footer>
 
   <script src="script.js"></script>
